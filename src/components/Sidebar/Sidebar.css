@@ -1,0 +1,30 @@
+.sidebar{
+    width: 300px;
+    padding: 30px;
+    background-color: var(--bg-panel);
+    border-right: 1px solid var(--border-color);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav_btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 18px;
+    font-size: 18px;
+    font-weight: 600;
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    transition: 0.3s;
+}
+
+.nav_btn:hover {
+    border-color: #7174ed;
+}

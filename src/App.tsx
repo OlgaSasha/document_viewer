@@ -4,20 +4,22 @@ import Sidebar from "./components/Sidebar/Sidebar.tsx";
 
 import Viewer from "./components/Viewer/Viewer.tsx";
 
+
+
 function App() {
+    return (
+        <div className="app-wrapper">
+
+            <Header />
 
 
-  return (
-      <>
-
-        <Header />
-        <main className="main_layout">
-          <Sidebar />
-          <Viewer />
-        </main>
-
-      </>
-
-  );
+            <div className="main-layout">
+                <Sidebar />
+                <Viewer />
+            </div>
+        </div>
+    );
 }
+
+
 export default App
