@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+    <path d="M12 18C12 15.7909 13.7909 14 16 14H36L44 22V46C44 48.2091 42.2091 50 40 50H16C13.7909 50 12 48.2091 12 46V18Z" fill="#06b6d4" fill-opacity="0.3"/>
+
+    <path d="M20 10C20 7.79086 21.7909 6 24 6H44L52 14V40C52 42.2091 50.2091 44 48 44H24C21.7909 44 20 42.2091 20 40V10Z" fill="#06b6d4"/>
+
+    <path d="M44 6V14H52L44 6Z" fill="#f8fafc"/>
+
+    <rect x="26" y="18" width="18" height="2.5" rx="1.25" fill="#0b0f19"/>
+    <rect x="26" y="24" width="18" height="2.5" rx="1.25" fill="#0b0f19"/>
+    <rect x="26" y="30" width="12" height="2.5" rx="1.25" fill="#0b0f19"/>
+</svg>
