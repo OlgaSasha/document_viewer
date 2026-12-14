@@ -1,0 +1,50 @@
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    background-color: var(--bg-panel);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 30px;
+}
+.logo_area{
+    display: flex;
+    align-items: center;
+    font-size: 35px;
+}
+.upload_area{
+
+   flex: 1;
+    max-width: 500px;
+    text-align: center;
+    border: 2px dashed var(--text-muted);
+    padding: 12px;
+    border-radius: 12px;
+    background-color: var(--bg-main);
+    cursor: pointer;
+    transition: 0.3s
+}
+
+.upload_area:hover{
+    border-color: #7174ed;
+    background-color: var(--bg-panel);
+}
+.upload_title {
+    font-size: 20px;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+.upload_subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+.settings_btn {
+
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+    color: white;
+    background-color: var(--bg-panel);
+}
